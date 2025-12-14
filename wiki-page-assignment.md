@@ -4,7 +4,7 @@ This is the wiki page for my project
 ## Project Purpose
 The main focus of this project is to create a robust network device manager system.
 ## Key Features design and techniques used:
-there are various key features implemented such as....
+there are various key features implemented such as interfaces, inheritance, searching algorithm, sorting algorithm, singleton design pattern, file handling and data persistence
 ## Class overview
 Class have played a vital role in the development of this system. The system implements 6 key classes which will be described below.
 ### Manger
@@ -42,10 +42,17 @@ During the development debugging was a key aspect to ensure key features were im
 ### Object sorting
 
 Sorting objects is a key aspect of the final solution so it is important that it is implemented to a high standard. The main tests involve testing the compare to method within the device class which also involves the use of an interface. There is 3 possible outcomes when comparing two objects/ values each should return a value we can test:
-	Objects are same = 0
-	Current object is less than the one your comparing = -1
-	Current object is greater than the one your comparing = 1
+*  Objects are same = 0
+* Current object is less than the one your comparing = -1
+* Current object is greater than the one your comparing = 1
 
 ### file handling 
+This is a very basic test to see if a file exists on the system and is testing the FileExist method within the FileSystem class. This test always fails and I don't know why when the file definitely exists.
+
 ### check device testing
+
+The check device method checks to see if the list is 0 and has a comparison within it so that when the list is empty the user is prompted to add a device there, I have designed the unit test to check that 0 is produced when the list is empty.
+
 ### logger testing
+
+This test simply tests that the log system works effectively.
