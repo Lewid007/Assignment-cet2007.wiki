@@ -37,3 +37,15 @@ The main purpose is to implement a logger to log key system events to a text fil
 This class provides functionality to the system with all the main methods corresponding to a menu option. This is the biggest class but implements the most features.
 
 ## Testing and debugging:
+
+During the development debugging was a key aspect to ensure key features were implemented to a high standard. Alongside the main program there is 4 unit test files that include 6 individual unit tests of which 5 pass.
+### Object sorting
+
+Sorting objects is a key aspect of the final solution so it is important that it is implemented to a high standard. The main tests involve testing the compare to method within the device class which also involves the use of an interface. There is 3 possible outcomes when comparing two objects/ values each should return a value we can test:
+	Objects are same = 0
+	Current object is less than the one your comparing = -1
+	Current object is greater than the one your comparing = 1
+
+### file handling 
+### check device testing
+### logger testing
