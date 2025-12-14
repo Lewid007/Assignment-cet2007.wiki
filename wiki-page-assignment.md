@@ -4,7 +4,7 @@ This is the wiki page for my project
 ## Project Purpose
 The main focus of this project is to create a robust network device manager system.
 ## Key Features design and techniques used:
-there are various key features implemented such as interfaces, inheritance, searching algorithm, sorting algorithm, singleton design pattern, file handling and data persistence
+There are various key features implemented such as interfaces, inheritance, searching algorithm, sorting algorithm, singleton design pattern, file handling and data persistence
 ## Class overview
 Class have played a vital role in the development of this system. The system implements 6 key classes which will be described below.
 ### Manger
