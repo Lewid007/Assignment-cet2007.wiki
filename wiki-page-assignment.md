@@ -1,0 +1,30 @@
+# Welcome to the Assignment-cet2007 
+
+This is the wiki page for my project 
+## Project Purpose
+
+## Key Features design and techniques used:
+## Class overview
+### Manger
+### FileSystem
+
+This class will be mainly used for the json files and will set up and control the file handling of devices to a json file as and when they are manipulated and changed within the system. There should only ever be one file created to store the devices.
+The main methods in this class are vital to ensure the json file system runs effectively.
+
+1.	This will add devices from the system to the file
+2.	This will load the file into the system to be deserialized and read to the console
+3.	This will check the file exists within the system and create one if it doesn’t.
+
+### Device
+
+The device class alongside status provide the core functionality within the system and will link to a list which will then be stored in a Json file and contain all device info, there may also be multiple interfaces involved with this class to allow specific actions to be carried out such as sorting items within the list. This class is also a sub class (child) of the Status class.
+
+### Status
+
+This class will be responsible for setting up the status of devices. Status is very important as it means (if it was a live network system) device status plays a vital role as offline devices may impact users as if a server goes down then multiple devices may depend on that server. This is a parent class of device as all devices must have a status to function
+
+### Logger 
+
+The main purpose is to implement a logger to log key system events to a text file. It uses the singleton design pattern meaning that only one instance of this class can be made. The log method will be responsible for writing logs to the text file, and the class follows a singleton design pattern meaning the class only has one instance that can be accessed globally.
+
+### MenuFunctionality
