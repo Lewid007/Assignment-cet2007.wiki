@@ -5,6 +5,7 @@ This is the wiki page for my project
 
 ## Key Features design and techniques used:
 ## Class overview
+Class have played a vital role in the development of this system. The system implements 6 key classes which will be described below.
 ### Manger
 
 This class will contain the basic user interface giving the user options on what they would like to do within the program meaning it will link most of the core functionality into one area of the system. This class is one of the most important classes in the entire project so it must be robustly tested to ensure everything links together and works effectively. This class only has one method which will will print the menu to the console and validate the menu options.
