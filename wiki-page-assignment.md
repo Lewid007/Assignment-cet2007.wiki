@@ -6,6 +6,9 @@ This is the wiki page for my project
 ## Key Features design and techniques used:
 ## Class overview
 ### Manger
+
+This class will contain the basic user interface giving the user options on what they would like to do within the program meaning it will link most of the core functionality into one area of the system. This class is one of the most important classes in the entire project so it must be robustly tested to ensure everything links together and works effectively. This class only has one method which will will print the menu to the console and validate the menu options.
+
 ### FileSystem
 
 This class will be mainly used for the json files and will set up and control the file handling of devices to a json file as and when they are manipulated and changed within the system. There should only ever be one file created to store the devices.
@@ -28,3 +31,7 @@ This class will be responsible for setting up the status of devices. Status is v
 The main purpose is to implement a logger to log key system events to a text file. It uses the singleton design pattern meaning that only one instance of this class can be made. The log method will be responsible for writing logs to the text file, and the class follows a singleton design pattern meaning the class only has one instance that can be accessed globally.
 
 ### MenuFunctionality
+
+This class provides functionality to the system with all the main methods corresponding to a menu option. This is the biggest class but implements the most features.
+
+## Testing and debugging:
